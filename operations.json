@@ -1,0 +1,52 @@
+{
+ "status": "live",
+ "source": "FAA NAS Status and NOAA Aviation Weather Center",
+ "fetchedAt": "2026-12-05T13:24:19Z",
+ "faa": {
+  "status": "available",
+  "updatedAt": "2026-12-05T13:24:03Z",
+  "events": {
+   "JFK": [],
+   "EWR": [],
+   "LGA": []
+  }
+ },
+ "weather": {
+  "status": "available",
+  "airports": {
+   "JFK": {
+    "observedAt": "2026-12-05T12:51:00Z",
+    "category": "IFR",
+    "windKt": 11,
+    "gustKt": null,
+    "visibilityMi": "8",
+    "temperatureC": 12.8,
+    "dewpointC": 11.1,
+    "ceilingFt": 800.0,
+    "wx": null
+   },
+   "EWR": {
+    "observedAt": "2026-12-05T13:18:00Z",
+    "category": "MVFR",
+    "windKt": 7,
+    "gustKt": null,
+    "visibilityMi": "8",
+    "temperatureC": 12.8,
+    "dewpointC": 11.7,
+    "ceilingFt": 3000.0,
+    "wx": null
+   },
+   "LGA": {
+    "observedAt": "2026-12-05T12:51:00Z",
+    "category": "MVFR",
+    "windKt": 7,
+    "gustKt": null,
+    "visibilityMi": "10+",
+    "temperatureC": 13.3,
+    "dewpointC": 11.1,
+    "ceilingFt": 1300.0,
+    "wx": null
+   }
+  }
+ }
+}
