@@ -1,0 +1,69 @@
+{
+ "status": "live",
+ "source": "FAA NAS Status and NOAA Aviation Weather Center",
+ "fetchedAt": "2026-12-06T16:28:07Z",
+ "faa": {
+  "status": "available",
+  "updatedAt": "2026-12-06T16:27:39Z",
+  "events": {
+   "JFK": [],
+   "EWR": [
+    {
+     "type": "Airport Closures",
+     "reason": "!EWR 12/036 EWR AD AP CLSD TO TRANSIENT GA ACFT EXC 24HRS PPR 973-624-1660 2612061221-2612070300",
+     "averageDelay": null,
+     "maximumDelay": null,
+     "endTime": null,
+     "direction": null
+    },
+    {
+     "type": "Airport Closures",
+     "reason": "!EWR 12/035 EWR AD AP CLSD TO TRANSIENT GA ACFT EXC 24 HRS PPR 973-624-1660 2612061220-2612070300",
+     "averageDelay": null,
+     "maximumDelay": null,
+     "endTime": null,
+     "direction": null
+    }
+   ],
+   "LGA": []
+  }
+ },
+ "weather": {
+  "status": "available",
+  "airports": {
+   "JFK": {
+    "observedAt": "2026-12-06T15:51:00Z",
+    "category": "MVFR",
+    "windKt": 11,
+    "gustKt": null,
+    "visibilityMi": "10+",
+    "temperatureC": 7.8,
+    "dewpointC": 2.2,
+    "ceilingFt": 2600.0,
+    "wx": null
+   },
+   "EWR": {
+    "observedAt": "2026-12-06T15:51:00Z",
+    "category": "MVFR",
+    "windKt": 6,
+    "gustKt": null,
+    "visibilityMi": "10+",
+    "temperatureC": 8.3,
+    "dewpointC": 2.2,
+    "ceilingFt": 2500.0,
+    "wx": null
+   },
+   "LGA": {
+    "observedAt": "2026-12-06T15:51:00Z",
+    "category": "MVFR",
+    "windKt": 12,
+    "gustKt": null,
+    "visibilityMi": "10+",
+    "temperatureC": 7.8,
+    "dewpointC": 1.7,
+    "ceilingFt": 2700.0,
+    "wx": null
+   }
+  }
+ }
+}
