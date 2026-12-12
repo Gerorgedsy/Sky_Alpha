@@ -1,0 +1,209 @@
+{
+ "trained_at": "2026-12-12T23:16:28.615846+00:00",
+ "departure": {
+  "rows": 27947,
+  "positive_rate": 0.15608115361219452,
+  "threshold": 0.5,
+  "accuracy": 0.8395176584248757,
+  "precision": 0.44896265560165977,
+  "recall": 0.1240256762952774,
+  "f1": 0.19435961918447997,
+  "roc_auc": 0.7163221704747295,
+  "pr_auc": 0.31732148780659747,
+  "brier_score": 0.12285768260663223,
+  "naive_probability": 0.16645443026375245,
+  "naive_brier_score": 0.1318274319677708,
+  "expected_calibration_error": 0.038969731989054554,
+  "without_live_inputs": {
+   "accuracy": 0.8400543886642573,
+   "precision": 0.3884297520661157,
+   "recall": 0.04309949564419991,
+   "brier_score": 0.12338507482857324,
+   "roc_auc": 0.7070491856501167,
+   "recall_at_0.3": 0.32668500687757906,
+   "flights": 27947
+  },
+  "by_horizon": {
+   "0-3h": {
+    "accuracy": 0.8296907216494845,
+    "precision": 0.4892086330935252,
+    "recall": 0.16585365853658537,
+    "brier_score": 0.12719478463297237,
+    "roc_auc": 0.7197191793257882,
+    "recall_at_0.3": 0.45121951219512196,
+    "flights": 2425
+   },
+   "3-8h": {
+    "accuracy": 0.8437971952535059,
+    "precision": 0.4918918918918919,
+    "recall": 0.1262135922330097,
+    "brier_score": 0.11923364226468641,
+    "roc_auc": 0.7351704149619029,
+    "recall_at_0.3": 0.42441054091539526,
+    "flights": 4635
+   },
+   "8-30h": {
+    "accuracy": 0.839708909848231,
+    "precision": 0.4335981838819523,
+    "recall": 0.11822965026307644,
+    "brier_score": 0.12315834591735393,
+    "roc_auc": 0.7119640182885076,
+    "recall_at_0.3": 0.432992881460848,
+    "flights": 20887
+   }
+  },
+  "direction": "departure",
+  "test_rows": 27947,
+  "train_rows": 316471,
+  "test_start": "2026-09-01",
+  "test_end": "2026-09-30",
+  "delay_rate": 0.15608115361219452,
+  "mae_minutes": 19.674334345400943,
+  "mae_minutes_predict_zero": 20.103910974344295,
+  "within_15_min": 0.7584356102622821,
+  "range_80_coverage": 0.6279385980606147,
+  "range_80_coverage_when_correct": 0.7479754496632853,
+  "recall_at_0.3": 0.4332874828060523,
+  "calibration": [
+   {
+    "bin": "(-0.001, 0.1]",
+    "mean_probability": 0.065,
+    "delay_rate": 0.055,
+    "flights": 7426
+   },
+   {
+    "bin": "(0.1, 0.2]",
+    "mean_probability": 0.146,
+    "delay_rate": 0.118,
+    "flights": 11096
+   },
+   {
+    "bin": "(0.2, 0.3]",
+    "mean_probability": 0.265,
+    "delay_rate": 0.211,
+    "flights": 3572
+   },
+   {
+    "bin": "(0.3, 0.5]",
+    "mean_probability": 0.378,
+    "delay_rate": 0.297,
+    "flights": 4976
+   },
+   {
+    "bin": "(0.5, 0.7]",
+    "mean_probability": 0.584,
+    "delay_rate": 0.459,
+    "flights": 847
+   },
+   {
+    "bin": "(0.7, 1.0]",
+    "mean_probability": 0.854,
+    "delay_rate": 0.767,
+    "flights": 30
+   }
+  ]
+ },
+ "arrival": {
+  "rows": 26913,
+  "positive_rate": 0.17144131089064765,
+  "threshold": 0.5,
+  "accuracy": 0.8199754765355033,
+  "precision": 0.421160409556314,
+  "recall": 0.13372345036844388,
+  "f1": 0.20299391347261062,
+  "roc_auc": 0.7100028326060639,
+  "pr_auc": 0.31487569663919174,
+  "brier_score": 0.13396939298310465,
+  "naive_probability": 0.18248446612741748,
+  "naive_brier_score": 0.14217113908832738,
+  "expected_calibration_error": 0.04022745080773551,
+  "without_live_inputs": {
+   "accuracy": 0.8207186118232824,
+   "precision": 0.30280373831775703,
+   "recall": 0.035110533159947985,
+   "brier_score": 0.13545153996705395,
+   "roc_auc": 0.692592403713311,
+   "recall_at_0.3": 0.41915908105765065,
+   "flights": 26913
+  },
+  "by_horizon": {
+   "0-3h": {
+    "accuracy": 0.8353997434801197,
+    "precision": 0.5945945945945946,
+    "recall": 0.1625615763546798,
+    "brier_score": 0.12816320505831266,
+    "roc_auc": 0.7362321259738176,
+    "recall_at_0.3": 0.5,
+    "flights": 2339
+   },
+   "3-8h": {
+    "accuracy": 0.8226059654631083,
+    "precision": 0.45454545454545453,
+    "recall": 0.12305699481865284,
+    "brier_score": 0.13189876185690586,
+    "roc_auc": 0.7164891770694121,
+    "recall_at_0.3": 0.48186528497409326,
+    "flights": 4459
+   },
+   "8-30h": {
+    "accuracy": 0.8175988068605519,
+    "precision": 0.3982532751091703,
+    "recall": 0.13271245634458673,
+    "brier_score": 0.13510355245354008,
+    "roc_auc": 0.7054882646445821,
+    "recall_at_0.3": 0.5110593713620489,
+    "flights": 20115
+   }
+  },
+  "direction": "arrival",
+  "test_rows": 26913,
+  "train_rows": 314635,
+  "test_start": "2026-09-02",
+  "test_end": "2026-10-01",
+  "delay_rate": 0.17144131089064765,
+  "mae_minutes": 26.617388889772286,
+  "mae_minutes_predict_zero": 26.762308178203842,
+  "within_15_min": 0.5994872366514324,
+  "range_80_coverage": 0.6477910303570765,
+  "range_80_coverage_when_correct": 0.7900126880551024,
+  "recall_at_0.3": 0.5052015604681405,
+  "calibration": [
+   {
+    "bin": "(-0.001, 0.1]",
+    "mean_probability": 0.069,
+    "delay_rate": 0.063,
+    "flights": 8457
+   },
+   {
+    "bin": "(0.1, 0.2]",
+    "mean_probability": 0.146,
+    "delay_rate": 0.13,
+    "flights": 6523
+   },
+   {
+    "bin": "(0.2, 0.3]",
+    "mean_probability": 0.257,
+    "delay_rate": 0.198,
+    "flights": 4563
+   },
+   {
+    "bin": "(0.3, 0.5]",
+    "mean_probability": 0.367,
+    "delay_rate": 0.29,
+    "flights": 5905
+   },
+   {
+    "bin": "(0.5, 0.7]",
+    "mean_probability": 0.543,
+    "delay_rate": 0.416,
+    "flights": 1306
+   },
+   {
+    "bin": "(0.7, 1.0]",
+    "mean_probability": 0.713,
+    "delay_rate": 0.465,
+    "flights": 159
+   }
+  ]
+ }
+}

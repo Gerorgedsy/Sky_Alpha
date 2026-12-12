@@ -1,0 +1,587 @@
+{
+ "dataset": {
+  "flights": 717748,
+  "start": "2025-10-01",
+  "end": "2026-09-30",
+  "carriers": 13,
+  "routes": 493,
+  "cancelled_share": 0.0427
+ },
+ "departure": {
+  "flights": 344418,
+  "delay_rate": 0.1656,
+  "median_delay_min": -3.0,
+  "mean_delay_min": 16.1,
+  "p90_delay_min": 58.0,
+  "by_airport": {
+   "EWR": {
+    "delay_rate": 0.1423,
+    "flights": 117823
+   },
+   "JFK": {
+    "delay_rate": 0.1663,
+    "flights": 98570
+   },
+   "LGA": {
+    "delay_rate": 0.1865,
+    "flights": 128025
+   }
+  },
+  "by_local_hour": {
+   "5": {
+    "delay_rate": 0.0622,
+    "flights": 2731
+   },
+   "6": {
+    "delay_rate": 0.0605,
+    "flights": 25406
+   },
+   "7": {
+    "delay_rate": 0.0687,
+    "flights": 29537
+   },
+   "8": {
+    "delay_rate": 0.0908,
+    "flights": 23393
+   },
+   "9": {
+    "delay_rate": 0.0996,
+    "flights": 22333
+   },
+   "10": {
+    "delay_rate": 0.1201,
+    "flights": 18088
+   },
+   "11": {
+    "delay_rate": 0.123,
+    "flights": 22589
+   },
+   "12": {
+    "delay_rate": 0.1468,
+    "flights": 15220
+   },
+   "13": {
+    "delay_rate": 0.152,
+    "flights": 19006
+   },
+   "14": {
+    "delay_rate": 0.1849,
+    "flights": 19925
+   },
+   "15": {
+    "delay_rate": 0.2066,
+    "flights": 24502
+   },
+   "16": {
+    "delay_rate": 0.2015,
+    "flights": 21236
+   },
+   "17": {
+    "delay_rate": 0.2276,
+    "flights": 22477
+   },
+   "18": {
+    "delay_rate": 0.2502,
+    "flights": 20507
+   },
+   "19": {
+    "delay_rate": 0.2509,
+    "flights": 20868
+   },
+   "20": {
+    "delay_rate": 0.2866,
+    "flights": 17967
+   },
+   "21": {
+    "delay_rate": 0.2657,
+    "flights": 14597
+   },
+   "22": {
+    "delay_rate": 0.3324,
+    "flights": 3953
+   },
+   "23": {
+    "delay_rate": 0.3735,
+    "flights": 83
+   }
+  },
+  "by_month": {
+   "2025-10": {
+    "delay_rate": 0.1443,
+    "flights": 30992
+   },
+   "2025-11": {
+    "delay_rate": 0.1671,
+    "flights": 29519
+   },
+   "2025-12": {
+    "delay_rate": 0.211,
+    "flights": 29728
+   },
+   "2026-01": {
+    "delay_rate": 0.1377,
+    "flights": 27056
+   },
+   "2026-02": {
+    "delay_rate": 0.142,
+    "flights": 24796
+   },
+   "2026-03": {
+    "delay_rate": 0.1885,
+    "flights": 29330
+   },
+   "2026-04": {
+    "delay_rate": 0.1177,
+    "flights": 29871
+   },
+   "2026-05": {
+    "delay_rate": 0.1163,
+    "flights": 29889
+   },
+   "2026-06": {
+    "delay_rate": 0.1555,
+    "flights": 28917
+   },
+   "2026-07": {
+    "delay_rate": 0.2336,
+    "flights": 27897
+   },
+   "2026-08": {
+    "delay_rate": 0.2183,
+    "flights": 28476
+   },
+   "2026-09": {
+    "delay_rate": 0.1561,
+    "flights": 27947
+   }
+  },
+  "by_weekday": {
+   "Fri": {
+    "delay_rate": 0.1609,
+    "flights": 51931
+   },
+   "Mon": {
+    "delay_rate": 0.1901,
+    "flights": 49696
+   },
+   "Sat": {
+    "delay_rate": 0.1536,
+    "flights": 41653
+   },
+   "Sun": {
+    "delay_rate": 0.211,
+    "flights": 48789
+   },
+   "Thu": {
+    "delay_rate": 0.1705,
+    "flights": 51350
+   },
+   "Tue": {
+    "delay_rate": 0.1447,
+    "flights": 49472
+   },
+   "Wed": {
+    "delay_rate": 0.1287,
+    "flights": 51527
+   }
+  },
+  "minutes_histogram": {
+   "15+ early": 1328,
+   "0\u201315 early": 216324,
+   "0\u201315 late": 48847,
+   "15\u201330": 21986,
+   "30\u201360": 22596,
+   "60\u2013120": 18783,
+   "120+": 14554
+  },
+  "by_carrier": {
+   "AA": {
+    "delay_rate": 0.1681,
+    "flights": 38466
+   },
+   "AS": {
+    "delay_rate": 0.1289,
+    "flights": 6814
+   },
+   "B6": {
+    "delay_rate": 0.2104,
+    "flights": 42931
+   },
+   "DL": {
+    "delay_rate": 0.1535,
+    "flights": 64261
+   },
+   "F9": {
+    "delay_rate": 0.2498,
+    "flights": 4987
+   },
+   "G4": {
+    "delay_rate": 0.0918,
+    "flights": 534
+   },
+   "NK": {
+    "delay_rate": 0.2407,
+    "flights": 8097
+   },
+   "UA": {
+    "delay_rate": 0.1528,
+    "flights": 75796
+   },
+   "WN": {
+    "delay_rate": 0.242,
+    "flights": 11219
+   },
+   "YX": {
+    "delay_rate": 0.1446,
+    "flights": 90307
+   }
+  },
+  "by_weather": {
+   "thunderstorm": {
+    "delay_rate": 0.704,
+    "flights": 892
+   },
+   "rain_or_snow": {
+    "delay_rate": 0.2417,
+    "flights": 31549
+   },
+   "ceiling_below_1000ft": {
+    "delay_rate": 0.2384,
+    "flights": 17083
+   },
+   "gusts_25kt_plus": {
+    "delay_rate": 0.2241,
+    "flights": 37520
+   },
+   "clear_and_calm": {
+    "delay_rate": 0.1417,
+    "flights": 226836
+   }
+  },
+  "by_recent_airport_delay": {
+   "early": {
+    "delay_rate": 0.1061,
+    "flights": 146093
+   },
+   "0\u201315 min": {
+    "delay_rate": 0.2032,
+    "flights": 126069
+   },
+   "15\u201330 min": {
+    "delay_rate": 0.4142,
+    "flights": 20360
+   },
+   "30\u201360 min": {
+    "delay_rate": 0.6719,
+    "flights": 5571
+   },
+   "60+ min": {
+    "delay_rate": 0.8926,
+    "flights": 801
+   }
+  }
+ },
+ "arrival": {
+  "flights": 341548,
+  "delay_rate": 0.1816,
+  "median_delay_min": -6.0,
+  "mean_delay_min": 12.0,
+  "p90_delay_min": 65.0,
+  "by_airport": {
+   "EWR": {
+    "delay_rate": 0.1603,
+    "flights": 117024
+   },
+   "JFK": {
+    "delay_rate": 0.1674,
+    "flights": 97645
+   },
+   "LGA": {
+    "delay_rate": 0.2121,
+    "flights": 126879
+   }
+  },
+  "by_local_hour": {
+   "0": {
+    "delay_rate": 0.2381,
+    "flights": 3679
+   },
+   "1": {
+    "delay_rate": 0.2938,
+    "flights": 1011
+   },
+   "2": {
+    "delay_rate": 0.3896,
+    "flights": 77
+   },
+   "3": {
+    "delay_rate": 0.4,
+    "flights": 5
+   },
+   "4": {
+    "delay_rate": 0.1006,
+    "flights": 487
+   },
+   "5": {
+    "delay_rate": 0.1187,
+    "flights": 4935
+   },
+   "6": {
+    "delay_rate": 0.1003,
+    "flights": 5774
+   },
+   "7": {
+    "delay_rate": 0.0845,
+    "flights": 18364
+   },
+   "8": {
+    "delay_rate": 0.0752,
+    "flights": 16136
+   },
+   "9": {
+    "delay_rate": 0.0677,
+    "flights": 18126
+   },
+   "10": {
+    "delay_rate": 0.0844,
+    "flights": 18367
+   },
+   "11": {
+    "delay_rate": 0.0916,
+    "flights": 17350
+   },
+   "12": {
+    "delay_rate": 0.12,
+    "flights": 16096
+   },
+   "13": {
+    "delay_rate": 0.1395,
+    "flights": 19728
+   },
+   "14": {
+    "delay_rate": 0.1553,
+    "flights": 22625
+   },
+   "15": {
+    "delay_rate": 0.1568,
+    "flights": 21673
+   },
+   "16": {
+    "delay_rate": 0.1941,
+    "flights": 19973
+   },
+   "17": {
+    "delay_rate": 0.222,
+    "flights": 21130
+   },
+   "18": {
+    "delay_rate": 0.2435,
+    "flights": 19333
+   },
+   "19": {
+    "delay_rate": 0.2809,
+    "flights": 19675
+   },
+   "20": {
+    "delay_rate": 0.2852,
+    "flights": 21767
+   },
+   "21": {
+    "delay_rate": 0.3113,
+    "flights": 21090
+   },
+   "22": {
+    "delay_rate": 0.294,
+    "flights": 15763
+   },
+   "23": {
+    "delay_rate": 0.2543,
+    "flights": 18384
+   }
+  },
+  "by_month": {
+   "2025-10": {
+    "delay_rate": 0.1829,
+    "flights": 30766
+   },
+   "2025-11": {
+    "delay_rate": 0.1982,
+    "flights": 29422
+   },
+   "2025-12": {
+    "delay_rate": 0.2201,
+    "flights": 29662
+   },
+   "2026-01": {
+    "delay_rate": 0.1428,
+    "flights": 27060
+   },
+   "2026-02": {
+    "delay_rate": 0.1473,
+    "flights": 24738
+   },
+   "2026-03": {
+    "delay_rate": 0.2193,
+    "flights": 29171
+   },
+   "2026-04": {
+    "delay_rate": 0.1301,
+    "flights": 29809
+   },
+   "2026-05": {
+    "delay_rate": 0.1186,
+    "flights": 29704
+   },
+   "2026-06": {
+    "delay_rate": 0.1759,
+    "flights": 28572
+   },
+   "2026-07": {
+    "delay_rate": 0.2423,
+    "flights": 26873
+   },
+   "2026-08": {
+    "delay_rate": 0.2264,
+    "flights": 27999
+   },
+   "2026-09": {
+    "delay_rate": 0.175,
+    "flights": 27768
+   },
+   "2026-10": {
+    "delay_rate": 0.25,
+    "flights": 4
+   }
+  },
+  "by_weekday": {
+   "Fri": {
+    "delay_rate": 0.1742,
+    "flights": 51367
+   },
+   "Mon": {
+    "delay_rate": 0.2116,
+    "flights": 49376
+   },
+   "Sat": {
+    "delay_rate": 0.158,
+    "flights": 41981
+   },
+   "Sun": {
+    "delay_rate": 0.2334,
+    "flights": 47471
+   },
+   "Thu": {
+    "delay_rate": 0.1915,
+    "flights": 50583
+   },
+   "Tue": {
+    "delay_rate": 0.1644,
+    "flights": 49583
+   },
+   "Wed": {
+    "delay_rate": 0.1385,
+    "flights": 51187
+   }
+  },
+  "minutes_histogram": {
+   "15+ early": 107663,
+   "0\u201315 early": 100977,
+   "0\u201315 late": 48411,
+   "15\u201330": 23734,
+   "30\u201360": 24223,
+   "60\u2013120": 20588,
+   "120+": 15952
+  },
+  "by_carrier": {
+   "AA": {
+    "delay_rate": 0.231,
+    "flights": 38030
+   },
+   "AS": {
+    "delay_rate": 0.1093,
+    "flights": 6734
+   },
+   "B6": {
+    "delay_rate": 0.2027,
+    "flights": 42553
+   },
+   "DL": {
+    "delay_rate": 0.1662,
+    "flights": 63589
+   },
+   "F9": {
+    "delay_rate": 0.2669,
+    "flights": 4975
+   },
+   "G4": {
+    "delay_rate": 0.0619,
+    "flights": 533
+   },
+   "NK": {
+    "delay_rate": 0.2745,
+    "flights": 8050
+   },
+   "UA": {
+    "delay_rate": 0.165,
+    "flights": 75058
+   },
+   "WN": {
+    "delay_rate": 0.2303,
+    "flights": 11148
+   },
+   "YX": {
+    "delay_rate": 0.1624,
+    "flights": 89872
+   }
+  },
+  "by_weather": {
+   "thunderstorm": {
+    "delay_rate": 0.73,
+    "flights": 1000
+   },
+   "rain_or_snow": {
+    "delay_rate": 0.2774,
+    "flights": 30261
+   },
+   "ceiling_below_1000ft": {
+    "delay_rate": 0.2781,
+    "flights": 16280
+   },
+   "gusts_25kt_plus": {
+    "delay_rate": 0.2556,
+    "flights": 38178
+   },
+   "clear_and_calm": {
+    "delay_rate": 0.1539,
+    "flights": 224417
+   }
+  },
+  "by_recent_airport_delay": {
+   "early": {
+    "delay_rate": 0.0963,
+    "flights": 140320
+   },
+   "0\u201315 min": {
+    "delay_rate": 0.1922,
+    "flights": 141834
+   },
+   "15\u201330 min": {
+    "delay_rate": 0.4158,
+    "flights": 26618
+   },
+   "30\u201360 min": {
+    "delay_rate": 0.6645,
+    "flights": 9578
+   },
+   "60+ min": {
+    "delay_rate": 0.8243,
+    "flights": 1901
+   }
+  }
+ },
+ "airports": [
+  "JFK",
+  "LGA",
+  "EWR"
+ ]
+}
