@@ -1,0 +1,61 @@
+{
+ "status": "live",
+ "source": "FAA NAS Status and NOAA Aviation Weather Center",
+ "fetchedAt": "2026-12-12T10:58:17Z",
+ "faa": {
+  "status": "available",
+  "updatedAt": "2026-12-12T10:58:01Z",
+  "events": {
+   "JFK": [],
+   "EWR": [
+    {
+     "type": "Airport Closures",
+     "reason": "!EWR 12/069 EWR AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 973-624-1660 2612091452-2612141100",
+     "averageDelay": null,
+     "maximumDelay": null,
+     "endTime": null,
+     "direction": null
+    }
+   ],
+   "LGA": []
+  }
+ },
+ "weather": {
+  "status": "available",
+  "airports": {
+   "JFK": {
+    "observedAt": "2026-12-12T10:51:00Z",
+    "category": "VFR",
+    "windKt": 15,
+    "gustKt": 21,
+    "visibilityMi": "10+",
+    "temperatureC": 5.6,
+    "dewpointC": -3.3,
+    "ceilingFt": null,
+    "wx": null
+   },
+   "EWR": {
+    "observedAt": "2026-12-12T10:51:00Z",
+    "category": "VFR",
+    "windKt": 4,
+    "gustKt": null,
+    "visibilityMi": "10+",
+    "temperatureC": 3.3,
+    "dewpointC": -2.8,
+    "ceilingFt": null,
+    "wx": null
+   },
+   "LGA": {
+    "observedAt": "2026-12-12T10:51:00Z",
+    "category": "VFR",
+    "windKt": 14,
+    "gustKt": null,
+    "visibilityMi": "10+",
+    "temperatureC": 6.1,
+    "dewpointC": -2.2,
+    "ceilingFt": null,
+    "wx": null
+   }
+  }
+ }
+}
